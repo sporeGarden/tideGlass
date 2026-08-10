@@ -55,6 +55,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Replaced monolithic rges.rs with modular enrichment.rs in tideglass-core
 - Zero-copy types (Arc<str> newtypes) for GeneId, CompoundId, CellLineId
+- G72 dep pandemic: `rt-multi-thread` → `rt` (current-thread) — protist doesn't need thread pool
+- westGate data federation: 519 GB → 3.21 TB / 452 GB CAS pool across all docs
+- Socket naming: `neural-api-default.sock` → `neural-api-*.sock` prefix-glob discovery
+- GPS data status: NumPy/pickle → JSON (11 files, 103 MB) — CAS-ingested with BLAKE3
 
 ### Removed
 

@@ -71,15 +71,19 @@ mixed-state data on westGate.
 
 ## Dependencies
 
-Rust workspace is complete (serde, serde_json, thiserror, rand, tokio, base64).
-Python validation is deferred to a future phase. Remaining: Chen 2017 benchmark (r >= 0.52), cell boot on westGate,
+Rust workspace is complete (6 external deps: serde, serde_json, thiserror,
+rand, tokio, base64). 21 unique transitive deps — all pure Rust. G72
+dependency pandemic: already compliant (current-thread tokio, no HTTP,
+no GPU, no logging crate). Python validation deferred.
+Remaining: Chen 2017 benchmark (r >= 0.52), cell boot on westGate,
 provenance write via Neural API.
 
 ## Status
 
-Phase 4 — Package. Rust workspace rebuilt and tested (220 tests, 17 IPC methods). G56 Neural
-API routing with direct nestGate fallback. Validated against live 13-primal
-NUCLEUS on westGate — first RGES computation on live hardware. CAS pool at
-452 GB (convoy provenance at 145/s). GPS data converted (11 JSON, 103 MB).
-`content.query` wired. `PetalTongueClient` activated. Current work: cell boot
-on westGate, Chen 2017 benchmark (r >= 0.52), provenance write chain.
+Phase 4 — Package. Rust workspace rebuilt and tested (220 tests, 17 IPC
+methods, 1.9 MB release binary). G56 Neural API routing with direct nestGate
+fallback. Validated against live 14-primal NUCLEUS on westGate. G72 dependency
+pandemic: current-thread tokio, 21 transitive deps, zero unsafe. GPS data
+converted (11 JSON, 103 MB) and CAS-ingested. `content.query` wired.
+`PetalTongueClient` activated. Cell boot awaits westGate depot pull.
+Current work: Chen 2017 benchmark (r >= 0.52), provenance write chain.

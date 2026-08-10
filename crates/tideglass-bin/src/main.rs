@@ -146,7 +146,10 @@ fn run_server(socket_path: &str) -> ExitCode {
         socket_path
     );
 
-    let runtime = match tokio::runtime::Runtime::new() {
+    let runtime = match tokio::runtime::Builder::new_current_thread()
+        .enable_all()
+        .build()
+    {
         Ok(runtime) => runtime,
         Err(error) => {
             eprintln!("tideglass: failed to start tokio runtime: {error}");
