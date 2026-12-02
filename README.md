@@ -6,7 +6,7 @@
 
 | | |
 |-|-|
-| **Org** | [protoKarya](https://github.com/protoKarya) |
+| **Org** | [sporeGarden](https://github.com/sporeGarden) |
 | **Ecosystem** | [ecoPrimals](https://github.com/sporeGarden/ecoPrimals) |
 | **Origin** | GPS Platform — Bin Chen Lab, Michigan State University ([Cell 2026](https://www.cell.com/cell/fulltext/S0092-8674(26)00223-0)) |
 | **Collaborator** | Andrea Gonzales (NF Data Portal) → Bin Chen (PI, offered) |
